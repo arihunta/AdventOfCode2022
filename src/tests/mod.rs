@@ -12,6 +12,7 @@ mod day08_tests;
 mod day09_tests;
 mod day10_tests;
 mod day11_tests;
+mod day12_tests;
 
 pub fn read_file(path: &str) -> Vec<String> {
     match File::open(path) {
